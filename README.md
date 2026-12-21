@@ -1,71 +1,29 @@
-<div align="center">
+<p><img src="assets/profile-banner.svg" width="100%" alt="WorstOneee — Game Systems • Creative Dev. A cabin by a moonlit lake." /></p>
 
-<img src="assets/profile-banner.svg" width="100%" alt="WorstOneee — Game Systems • Creative Dev. A pixel art cabin overlooking a moonlit lake." />
+I'm from Brazil. I write Java plugins for Minecraft servers and build web tools. Outside of code, I'm into music and video production.
 
-<br /><br />
+### Minecraft plugins
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=750&lines=Turning+ideas+into+experiences.;Always+building+something+new." alt="Animated introduction" />
+<img src="assets/signal.svg" width="22" height="22" align="absmiddle" alt="" /> &nbsp; **[PingState + Vulcan Bridge](https://github.com/WorstOneee/ZwoPingState-Vulcan-Bridge)**<br />
+I built this for Serpens New Era to avoid banning players over lag. It checks the player's connection and server performance before acting on Vulcan alerts.
 
-</div>
+<img src="assets/book.svg" width="22" height="22" align="absmiddle" alt="" /> &nbsp; **[ModPanel](https://github.com/WorstOneee/Mod-Panel-By-Zwo)**<br />
+Paper server staff can check a player's history, mute them or issue a temporary ban from the inventory menu.
 
----
+<img src="assets/shield.svg" width="22" height="22" align="absmiddle" alt="" /> &nbsp; **[ZwoAEP](https://github.com/WorstOneee/Zwo-Anti-Exploit-Packet)**<br />
+Filters malformed packets on Paper, Velocity and BungeeCord. The same JAR works on all three.
 
-<h3 align="center">A Bit About Me</h3>
+### Tools I use
 
-<p align="center">
-I'm a Brazilian creator who enjoys turning ideas into interactive experiences.<br />
-I build <strong>game systems, Minecraft plugins, web tools</strong> and other creative projects.<br />
-Beyond development, I'm into music, audiovisual production and online communities.
-</p>
+`Java` `JavaScript` `PHP` `Python` `HTML` `CSS` `MySQL` `Git` `VS Code`
 
-<h3 align="center">Tech Stack & Tools</h3>
+<details>
+<summary>GitHub activity</summary>
 
-<div align="center">
+<p><img src="assets/github-stats.svg" width="100%" alt="Public repositories, stars, followers and contributions over the past year" /></p>
+<p><img src="assets/github-activity.svg" width="100%" alt="Weekly GitHub activity" /></p>
+<img src="https://raw.githubusercontent.com/WorstOneee/WorstOneee/output/github-contribution-grid-snake.svg" width="100%" alt="A snake moving across my contribution calendar" />
 
-<img src="https://skillicons.dev/icons?i=java,js,php,html,css,mysql,python,git,github,vscode&perline=10&theme=dark" alt="Java, JavaScript, PHP, HTML, CSS, MySQL, Python, Git, GitHub and VS Code" />
+</details>
 
-</div>
-
-<h3 align="center">Open-Source Projects</h3>
-
-<div align="center">
-
-<a href="https://github.com/WorstOneee/Mod-Panel-By-Zwo"><img src="https://img.shields.io/badge/Mod%20Panel-0B172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Mod Panel" /></a>
-<a href="https://github.com/WorstOneee/Zwo-Anti-Exploit-Packet"><img src="https://img.shields.io/badge/Anti%20Exploit%20Packet-0B172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Anti Exploit Packet" /></a>
-<a href="https://github.com/WorstOneee/ZwoPingState-Vulcan-Bridge"><img src="https://img.shields.io/badge/PingState%20Bridge-0B172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="PingState Bridge" /></a>
-
-<br />
-
-<sub>Some of my other projects are kept in private repositories.</sub>
-
-</div>
-
-<h3 align="center">GitHub Activity</h3>
-
-<div align="center">
-
-<img src="assets/github-stats.svg" width="100%" alt="Self-hosted GitHub statistics" />
-
-<img src="assets/github-activity.svg" width="100%" alt="Self-hosted GitHub contributions chart" />
-
-</div>
-
-<h3 align="center">Contribution Snake</h3>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/WorstOneee/WorstOneee/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake" />
-
-<sub>Automatically updated through GitHub Actions.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-<b>Build. Break. Improve. Repeat.</b>
-
-<sub>Powered by curiosity, creativity and a few late-night commits.</sub>
-
-</div>
+<img src="assets/lakeside.svg" width="100%" alt="" />

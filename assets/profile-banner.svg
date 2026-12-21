@@ -10,14 +10,37 @@
 <linearGradient id="shade" x2="1" y2="0"><stop stop-color="#091329" stop-opacity=".9"/><stop offset=".34" stop-color="#0a1431" stop-opacity=".87"/><stop offset=".52" stop-color="#0b1737" stop-opacity=".77"/><stop offset=".67" stop-color="#0b1a39" stop-opacity="0"/></linearGradient>
 <clipPath id="frame"><rect width="420" height="128" rx="4"/></clipPath>
 <style>
-@keyframes glint{0%,100%{opacity:1}50%{opacity:.28}}
-@keyframes ember{0%,68%,100%{opacity:1}80%{opacity:.25}}
-.a,.b,.c{animation:glint 4s ease-in-out infinite}
-.b{animation-duration:5s;animation-delay:-2s}
-.c{animation-duration:3s;animation-delay:-1s}
-.lamp{animation:ember 3s ease infinite}
-@media (max-width:550px){#caption{shape-rendering:geometricPrecision}}
-@media (prefers-reduced-motion:reduce){.a,.b,.c,.lamp{animation:none}}
+@keyframes glint { 0%,100% {opacity:.92} 50% {opacity:.32} }
+@keyframes ember { 0%,68%,100% {opacity:1} 80% {opacity:.32} }
+@keyframes ripple {
+  0%,100% {transform:translate(-1px,0);opacity:.55}
+  50% {transform:translate(2px,0);opacity:.94}
+}
+@keyframes drift {
+  from {transform:translate(-4px,0)}
+  to {transform:translate(5px,0)}
+}
+@keyframes smoke {
+  0% {transform:translate(0,0);opacity:0}
+  16% {transform:translate(0,-3px);opacity:.58}
+  48% {transform:translate(-3px,-8px);opacity:.34}
+  78% {transform:translate(-8px,-13px);opacity:.2}
+  100% {transform:translate(-13px,-16px);opacity:0}
+}
+.smoke {opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .a,.b,.c {animation:glint 5s ease-in-out infinite}
+  .b {animation-duration:6.5s;animation-delay:-2.7s}
+  .c {animation-duration:4.2s;animation-delay:-1.4s}
+  .lamp {animation:ember 4s ease infinite}
+  .near,.far {animation:ripple 4.8s ease-in-out infinite}
+  .far {animation-duration:6.2s;animation-delay:-2.4s;animation-direction:reverse}
+  .clouds {animation:drift 20s ease-in-out infinite alternate}
+  .smoke {animation:smoke 6s linear infinite}
+  .s2 {animation-delay:-2s}
+  .s3 {animation-delay:-4s}
+}
+@media (max-width:550px) {#caption {shape-rendering:geometricPrecision}}
 </style>
 </defs>
 <g clip-path="url(#frame)">
@@ -44,7 +67,7 @@
 <path fill="#a4e4f3" d="M278 33h1v1H278ZM304 33h1v1H304ZM277 36h1v1H277ZM305 36h1v1H305ZM277 42h1v3H277ZM305 42h1v3H305ZM278 45h1v3H278ZM304 45h1v3H304ZM279 47h1v2H279ZM303 47h1v2H303ZM280 48h1v2H280ZM302 48h1v2H302ZM281 49h1v2H281ZM301 49h1v2H301ZM282 50h1v2H282ZM300 50h1v2H300ZM283 51h1v2H283ZM299 51h1v2H299ZM284 52h3v1H284ZM296 52h3v1H296ZM285 53h13v1H285ZM288 54h7v1H288Z"/>
 <path fill="#f4e7c9" d="M298 33h3v2H298ZM300 36h2v1H300ZM281 37h1v2H281ZM282 42h3v2H282ZM285 43h2v3H285ZM284 44h1v2H284ZM286 47h2v1H286ZM295 48h4v2H295ZM293 49h2v2H293Z"/>
 </g>
-<g opacity="0.62">
+<g class="clouds" opacity="0.62">
 <path fill="#b2deff" d="M254 47h30v1H254ZM265 49h26v1H265ZM301 50h24v1H301ZM287 52h42v1H287Z"/>
 <path fill="#ffc5b0" d="M232 68h48v1H232ZM230 70h68v1H230ZM297 74h46v1H297ZM292 76h16v1H292Z"/>
 </g>
@@ -64,12 +87,12 @@
 <path fill="#86dfff" d="M276 112h5v1H276Z"/>
 <path fill="#ffefbf" d="M278 115h11v1H278Z"/>
 </g>
-<g class="b" opacity="0.8">
+<g class="far" opacity="0.8">
 <path fill="#baecff" d="M284 102h9v1H284ZM275 118h4v1H275ZM276 121h10v1H276Z"/>
 <path fill="#ffefbf" d="M284 113h9v1H284Z"/>
 <path fill="#86dfff" d="M279 122h11v1H279Z"/>
 </g>
-<g class="a" opacity="0.8">
+<g class="near" opacity="0.8">
 <path fill="#baecff" d="M282 102h4v1H282ZM284 106h11v1H284Z"/>
 <path fill="#ffefbf" d="M279 117h2v1H279Z"/>
 </g>
@@ -113,6 +136,11 @@
 <path fill="#ffda83" d="M351 82h1v1H351Z"/>
 <path fill="#94523b" d="M328 84h3v1H328ZM332 84h3v1H332ZM336 84h3v1H336ZM340 84h2v1H340ZM354 84h2v1H354Z"/>
 <path fill="#f59d4c" d="M342 84h1v1H342ZM344 84h10v1H344Z"/>
+</g>
+<g fill="#c2dcf1">
+<path class="smoke" d="M364 54v-2h2v2z"/>
+<path class="smoke s2" d="M363 54v-2h1v-1h2v2h-1v1z"/>
+<path class="smoke s3" d="M364 54v-3h2v1h1v2z"/>
 </g>
 <g class="lamp">
 <path fill="#ff6954" d="M358 47h2v2H358Z"/>
