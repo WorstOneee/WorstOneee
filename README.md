@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="WORSTONEEE — animated neon-blue banner" />
+<img src="assets/profile-banner.svg" width="100%" alt="WorstOneee — Game Systems • Creative Dev. A pixel art cabin overlooking a moonlit lake." />
 
 <br /><br />
 
